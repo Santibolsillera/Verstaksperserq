@@ -165,7 +165,7 @@ class App:
         root.protocol("WM_DELETE_WINDOW", self.cerrar)
 
         # --- cabecera ---
-        tk.Label(root, text="🍪 cookie clicker", bg=BG, fg=TEXTO,
+        tk.Label(root, text=" cookie clicker", bg=BG, fg=TEXTO,
                  font=(FUENTE, 22, "bold")).pack(pady=(18, 0))
         tk.Label(root, text="autoclicker para Cookie Clicker", bg=BG, fg=SUAVE,
                  font=(FUENTE, 10)).pack(pady=(0, 12))
